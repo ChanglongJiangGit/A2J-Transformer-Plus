@@ -100,8 +100,8 @@ Please download the datasets from their official sources:
 
 ### 1. File Organization
 First, download our trained checkpoints:
-* [RHD Checkpoint](https://drive.google.com/file/d/1QKqokPnSkWMRJjZkj04Nhf0eQCl66-6r/view?usp=share_link)
-* [HO3D Checkpoint](https://drive.google.com/file/d/1QKqokPnSkWMRJjZkj04Nhf0eQCl66-6r/view?usp=share_link)
+* [RHD Checkpoint](https://drive.google.com/file/d/1kSGxV5mjTCVCmXiIiau0nMf5VxDKH_Qi/view?usp=drive_link)
+* [HO3D Checkpoint](https://drive.google.com/file/d/1w53gfd39jqu5mzEAZHIVOroBNoFP0C4G/view?usp=drive_link)
 
 Then, organize your project directory as follows:
 
