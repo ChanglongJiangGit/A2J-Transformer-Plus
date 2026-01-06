@@ -45,6 +45,7 @@ This paper is an extension of our CVPR 2023 work, *"A2J-Transformer: Anchor-to-J
 </div>
 <br>
 
+---
 
 ## 🔥 News & Updates
 * **(2026-1-6)**: Source code (training and evaluation) is now open!
@@ -118,8 +119,6 @@ A2J-Transformer-Plus/
             └── snapshot_1.pth.tar  <-- Place HO3D checkpoint here
 ```
 
----
-
 ### 2. Evaluation
 
 #### RHD Dataset
@@ -141,8 +140,6 @@ A2J-Transformer-Plus/
    cd main
    python test.py --gpu <your_gpu_ids> --test_epoch 1
    ```
-
----
 
 ### 3. Training
 
