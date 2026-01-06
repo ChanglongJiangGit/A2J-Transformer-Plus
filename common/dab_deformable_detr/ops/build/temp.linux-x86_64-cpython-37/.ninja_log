@@ -1,0 +1,4 @@
+# ninja log v5
+0	3735	1679129115514689113	/data/data3/jiangchanglong/a2j_transformer/a2jformer/code/dab_deformable_detr/ops/build/temp.linux-x86_64-cpython-37/data/data3/jiangchanglong/a2j_transformer/a2jformer/code/dab_deformable_detr/ops/src/cpu/ms_deform_attn_cpu.o	e2de75e5b375cc4e
+1	20956	1679129132722667620	/data/data3/jiangchanglong/a2j_transformer/a2jformer/code/dab_deformable_detr/ops/build/temp.linux-x86_64-cpython-37/data/data3/jiangchanglong/a2j_transformer/a2jformer/code/dab_deformable_detr/ops/src/vision.o	4fcca007c48ab42c
+1	10197	1679129224914538863	/data/data3/jiangchanglong/a2j_transformer/a2jformer/code/dab_deformable_detr/ops/build/temp.linux-x86_64-cpython-37/data/data3/jiangchanglong/a2j_transformer/a2jformer/code/dab_deformable_detr/ops/src/cuda/ms_deform_attn_cuda.o	cff7359278247f80
