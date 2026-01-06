@@ -18,6 +18,13 @@
 
 </div>
 
+<div align="center">
+   <img src="assets/Figure1.png" width="500"/>
+  <br>
+  <em>Visualization of anchor-to-joint offsets and weights.</em>
+</div>
+<br>
+
 ---
 
 
@@ -28,7 +35,15 @@ This repository is the official implementation for the paper **"3D Hand Pose Est
 This paper is an extension of our CVPR 2023 work, *"A2J-Transformer: Anchor-to-Joint Transformer Network for 3D Interacting Hand Pose Estimation from a Single RGB Image"*.
 
 * **TPAMI 2025 Paper**: [Paper](https://doi.org/10.1109/TPAMI.2025.3609907)
-* **CVPR 2023 Base Work**: [Paper](https://arxiv.org/abs/2304.03635) | [Code](https://github.com/ChanglongJiangGit/A2J-Transformer)
+* **CVPR 2023 Paper**: [Paper](https://arxiv.org/abs/2304.03635) | [Code](https://github.com/ChanglongJiangGit/A2J-Transformer)
+
+
+<div align="center">
+   <img src="assets/Figure2.png" width="800"/>
+  <br>
+  <em> [Left] Articulate anchors through Transformer. [Right] Anchor-to-anchor self-attention visualization. The articulated anchors are aware of hands' relationship, allowing local anchor points to be aware of hands' global information. </em>
+</div>
+<br>
 
 
 ## 🔥 News & Updates
@@ -167,6 +182,8 @@ A2J-Transformer-Plus/
 > **IMPORTANT:** Our code is protected by patents and **cannot be used for commercial purposes**.
 
 If you have commercial needs, please contact **Prof. Yang Xiao** (Huazhong University of Science and Technology) at `Yang_Xiao@hust.edu.cn`.
+
+---
 
 ## 🖊️ Citation
 
