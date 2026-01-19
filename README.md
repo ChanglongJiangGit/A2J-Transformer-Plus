@@ -9,12 +9,13 @@
 
 ### *[Changlong Jiang](https://github.com/ChanglongJiangGit), Yang Xiao, [Jinghong Zheng](https://github.com/DeepZheng), [Haohong Kuang](https://github.com/HaohongKuang), Cunlin Wu, Mingyang Zhang, Zhiguo Cao, Min Du, Joey Tianyi Zhou, and Junsong Yuan*
 
-[![TPAMI 2025](https://img.shields.io/badge/TPAMI-2025-b31b1b.svg)](https://doi.org/10.1109/TPAMI.2025.3609907)
+[![TPAMI 2026](https://img.shields.io/badge/TPAMI-2026-b31b1b.svg)](https://doi.org/10.1109/TPAMI.2025.3609907)
 [![Paper](https://img.shields.io/badge/Paper-IEEE_Xplore-blue)](https://doi.org/10.1109/TPAMI.2025.3609907)
+[![Porject](https://img.shields.io/badge/Project-Page-green)](https://changlongjianggit.github.io/A2J-Transformer-Plus/)
 [![Framework](https://img.shields.io/badge/Framework-PyTorch-orange)](https://pytorch.org/)
 [![License](https://img.shields.io/badge/License-MIT-red)](LICENSE)
 
-<!-- **IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2025** -->
+<!-- **IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026** -->
 
 </div>
 
@@ -30,11 +31,11 @@
 
 ## 📖 Introduction
 
-This repository is the official implementation for the paper **"3D Hand Pose Estimation via Articulated Anchor-to-Joint 3D Local Regressors"**, published in **TPAMI 2025**.
+This repository is the official implementation for the paper **"3D Hand Pose Estimation via Articulated Anchor-to-Joint 3D Local Regressors"**, published in **TPAMI 2026**.
 
 This paper is an extension of our CVPR 2023 work, *"A2J-Transformer: Anchor-to-Joint Transformer Network for 3D Interacting Hand Pose Estimation from a Single RGB Image"*.
 
-* **TPAMI 2025 Paper**: [Paper](https://doi.org/10.1109/TPAMI.2025.3609907)
+* **TPAMI 2026 Paper**: [Paper](https://doi.org/10.1109/TPAMI.2025.3609907) | [Project](https://changlongjianggit.github.io/A2J-Transformer-Plus/)
 * **CVPR 2023 Paper**: [Paper](https://arxiv.org/abs/2304.03635) | [Code](https://github.com/ChanglongJiangGit/A2J-Transformer)
 
 

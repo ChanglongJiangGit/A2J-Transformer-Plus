@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+        content="3D Hand Pose Estimation via Articulated Anchor-to-Joint 3D Local Regressors (TPAMI 2026)">
+  <meta name="keywords" content="3D Hand Pose Estimation, A2J-Transformer, TPAMI 2026, Computer Vision">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A2J-Transformer-Plus: 3D Hand Pose Estimation via Articulated Anchor-to-Joint 3D Local Regressors</title>
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-PYVRSFMDRL');
+  </script>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="icon" href="./static/images/favicon.svg">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+<body>
+
+<nav class="navbar" role="navigation" aria-label="main navigation">
+  <div class="navbar-brand">
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </a>
+  </div>
+  <div class="navbar-menu">
+    <div class="navbar-start" style="flex-grow: 1; justify-content: center;">
+      <a class="navbar-item" href="https://github.com/ChanglongJiangGit">
+      <span class="icon">
+          <i class="fas fa-home"></i>
+      </span>
+      </a>
+
+      <div class="navbar-item has-dropdown is-hoverable">
+        <a class="navbar-link">
+          More Research
+        </a>
+        <div class="navbar-dropdown">
+          <a class="navbar-item" href="https://github.com/ChanglongJiangGit/A2J-Transformer-Plus">
+            A2J-Transformer-Plus
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">[IEEE TPAMI 2026] 3D Hand Pose Estimation via Articulated Anchor-to-Joint 3D Local Regressors</h1>
+          
+          <!-- <div class="is-size-4 publication-venue has-text-centered">
+            <span class="has-text-weight-bold">IEEE TPAMI 2026</span>
+          </div> -->
+          
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">
+              <a href="https://github.com/ChanglongJiangGit">Changlong Jiang</a><sup>1</sup>,</span>
+            <span class="author-block">
+              <a href="#">Yang Xiao</a><sup>1</sup>,</span>
+            <span class="author-block">
+              <a href="#">Jinghong Zheng</a><sup>1</sup>,
+            </span>
+            <span class="author-block">
+              <a href="#">Haohong Kuang</a><sup>1</sup>,
+            </span>
+            <span class="author-block">
+              <a href="#">Cunlin Wu</a><sup>1</sup>,
+            </span>
+            <span class="author-block">
+              <a href="#">Mingyang Zhang</a><sup>1</sup>,
+            </span>
+            <span class="author-block">
+              <a href="#">Zhiguo Cao</a><sup>1</sup>,
+            </span>
+            <span class="author-block">
+              <a href="#">Min Du</a><sup>2</sup>,
+            </span>
+            <span class="author-block">
+              <a href="#">Joey Tianyi Zhou</a><sup>3</sup>,
+            </span>
+            <span class="author-block">
+              <a href="#">Junsong Yuan</a><sup>4</sup>
+            </span>
+          </div>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block"><sup>1</sup>Huazhong University of Science and Technology,</span>
+            <span class="author-block"><sup>2</sup>ByteDance,</span>
+            <span class="author-block"><sup>3</sup>CFAR, A*STAR,</span>
+            <span class="author-block"><sup>4</sup>University at Buffalo</span>
+            </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <span class="link-block">
+                <a href="https://doi.org/10.1109/TPAMI.2025.3609907"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://github.com/ChanglongJiangGit/A2J-Transformer-Plus"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                  </a>
+              </span>
+              </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+
+        <div class="content has-text-justified">
+          <p>
+            In this paper, we propose to address monocular 3D hand pose estimation from a single RGB or depth image via articulated anchor-to-joint 3D local regressors, in form of A2J-Transformer+. The key idea is to make the local regressors (i.e., anchor points) in 3D space be aware of hand’s local fine details and global articulated context jointly, to facilitate predicting their 3D offsets toward hand joints with linear weighted aggregation for joint localization. Our intuition is that, local fine details help to estimate accurate offset but may suffer from the issues including serious occlusion, confusing similar patterns, and overfitting risk. On the other hand, hand’s global articulated context can essentially provide additional descriptive clues and constraints to alleviate these issues. To set anchor points adaptively in 3D space, A2J-Transformer+ runs in a 2-stage manner. At the first stage, since the input modality property anchor points distribute more densely on X-Y plane, it leads to lower prediction accuracy along Z direction compared with those in the X and Y directions. To alleviate this, at the second stage anchor points are set near the joints yielded by the first stage evenly along X, Y, and Z directions. This treatment brings two main advantages: (1) balancing the prediction accuracy along X, Y, and Z directions, and (2) ensuring the anchor-joint offsets are of small values relatively easy to estimate. Wide-range experiments on three RGB hand datasets (InterHand2.6 M, HO-3D V2 and RHP) and three depth hand datasets (NYU, ICVL and HANDS 2017) verify A2J-Transformer+’s superiority and generalization ability for different modalities (i.e., RGB and depth) and hand cases (i.e., single hand, interacting hands, and hand-object interaction), even outperforming model-based manners. The test on ITOP dataset reveals that, A2J-Transformer+ can also be applied to 3D human pose estimation task.          
+          </p>
+        </div>
+
+        <div class="content has-text-centered" style="margin-top: 20px;">
+          <img src="./static/images/abstract_figure1.png" alt="Abstract Image" style="width: 80%;">
+          <p style="font-size: 90%; color: #4a4a4a; margin-top: 5px;">
+            <strong>Figure 1.</strong> Comparison of informative anchor point distribution and predicted anchor-to-joint offsets among A2J, A2J-Transformer and A2J-Transformer+. Essentially, A2JTransformer+ is of the most concentrated informative anchor point distribution near hand joint, to alleviate the regression difficulty on anchor-to-joint offsets.
+          </p>
+        </div>
+
+      </div>
+    </div>
+    </div>
+</section>
+
+<!-- <section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <img src="./static/images/teaser.png" class="interpolation-image" alt="Teaser Image for A2J-Transformer-Plus"/>
+      <h2 class="subtitle has-text-centered">
+        Overview of our proposed <strong>A2J-Transformer+</strong> framework for 3D hand pose estimation.
+      </h2>
+    </div>
+  </div>
+</section> -->
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">Method Overview</h2>
+
+        <div class="content has-text-justified">
+          <p>
+            For the first time, we introduce Transformer’s non-local attention mechanism to anchor-to-joint based 3D hand pose estimation manner for monocular image, to make anchor point (i.e., local regressor) be aware of hand joints’ local fine details and global articulation context jointly;
+          </p>
+        </div>
+
+        <div class="content has-text-centered">
+          <img src="./static/images/method_figure1.png" class="interpolation-image" alt="Method Overview" style="width: 100%; height: auto;"/>
+          <p style="font-size: 90%; color: #4a4a4a; margin-top: 5px;">
+            <strong>Figure 2.</strong> [Left] Articulate anchors through Transformer. [Right] Anchor-to-anchor self-attention visualization. The articulated anchors are aware of hands' relationship, allowing local anchor points to be aware of hands' global information.
+          </p>
+        </div>
+        
+        <div class="content has-text-justified">
+          <p>
+            A 2-stage joint-aware 3D anchor point setting approach is proposed to make anchor points distribute near the target hand joints, which helps to reduce regression difficulty on anchor-to-joint offsets.
+          </p>
+        </div>
+
+        <div class="content has-text-centered">
+          <img src="./static/images/method_figure2.png" class="interpolation-image" alt="Method Overview" style="width: 100%; height: auto;"/>
+          <p style="font-size: 90%; color: #4a4a4a; margin-top: 5px;">
+            <strong>Figure 3.</strong> A2J-Transformer+ introduces a two-stage pipeline for monocular 3D hand pose estimation, addressing adaptive anchor placement in 3D space. Within the first stage, the anchors are preset fixedly in 3D space relatively dense along X-Y plane while sparse along Z. According to the joint prediction results from the first stage, within the second stage the anchors are set joint-wise adaptively, and evenly along X-Y-Z axes. Each stage consists of feature enhancement module (FEM), anchor interaction module (AIM), and prediction module (PM) for joint localization.
+          </p>
+        </div>
+
+        <div class="content has-text-centered">
+          <img src="./static/images/method_figure3.png" class="interpolation-image" alt="Method Overview" style="width: 100%; height: auto;"/>
+          <p style="font-size: 90%; color: #4a4a4a; margin-top: 5px;">
+            <strong>Figure 4.</strong>  The network architecture of anchor interaction module (AIM, left) and the multi-scale feature enhancement module (FEM, right).
+          </p>
+        </div>
+        
+        <div class="content has-text-justified">
+          <p>
+            Research effort is paid on 3D anchor point setting in a 2-stage running way, to make the anchor points distribute near the target joints for alleviating regression difficulty on anchor-to-joint offsets.
+            Besides, we find the problem within A2J-Transformer on imbalanced anchor point setting along X-Y-Z axes, and address it via setting anchor points around hand joints with even distribution in X, Y and Z directions on a sphere.
+          </p>
+        </div>
+
+        <div class="content has-text-centered">
+          <img src="./static/images/method_figure4.png" class="interpolation-image" alt="Method Overview" style="width: 100%; height: auto;"/>
+          <p style="font-size: 90%; color: #4a4a4a; margin-top: 5px;">
+            <strong>Figure 5.</strong>  Comparison among the anchor point setting methods towards A2J, A2J-Transformer and A2J-Transformer+.
+            MPJPE results of each model are evaluated on the InterHand2.6M test set. Compared with A2J and A2J-Transformer, A2JTransformer+’s
+            3D anchor setting way is adaptively joint-aware with more concentrated informative anchor distribution
+            near hand joint in 3D space, which helps to lead to A2J-Transformer+’s most accurate joint localization result.
+          </p>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">Quantitative Results</h2>
+
+        <div class="content has-text-justified">
+          <p>
+            We evaluate our method on 7 distinctive datasets with different scenarios, including RGB-based two hands datasets (i.e., InterHand2.6M, 
+            RHP), RGB-based hand-object interaction dataset (i.e., HO-3D V2), depth-based single hand datasets 
+            (i.e., NYU, ICVL, HANDS 2017), and depth-based human body pose dataset (i.e., ITOP). 
+            These datasets ensure a thorough investigation across different 3D pose estimation tasks and visual domains.
+          </p>
+        </div>
+
+        <div class="content has-text-centered">
+          <img src="./static/images/quantative_figure1.png" class="interpolation-image" alt="Quantitative Results" style="width: 100%; height: auto;"/>
+          <p style="font-size: 90%; color: #4a4a4a; margin-top: 5px;">
+            <strong>Figure 6.</strong>  Quantitative comparison with SOTA methods.
+          </p>
+        </div>
+
+        <div class="content has-text-justified">
+          <p>
+            Furthermore, we conduct extensive ablation studies to validate the effectiveness of each component in our proposed framework.
+          </p>
+        </div>
+
+        <div class="content has-text-centered">
+          <img src="./static/images/quantative_figure2.png" class="interpolation-image" alt="Quantitative Results" style="width: 100%; height: auto;"/>
+          <p style="font-size: 90%; color: #4a4a4a; margin-top: 5px;">
+            <strong>Figure 7.</strong>  Ablation studies.
+          </p>
+        </div>
+        
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">Qualitative Results</h2>
+
+        <div class="content has-text-centered">
+          <img src="./static/images/quali_figure1.png" class="interpolation-image" alt="Qualitative Results" style="width: 100%; height: auto;"/>
+          <p style="font-size: 90%; color: #4a4a4a; margin-top: 5px;">
+            <strong>Figure 8.</strong> [Left] Anchor-to-anchor attention visualization of A2JTransformer+
+            on InterHand2.6M, HO-3D V2, NYU and ITOP datasets. For better clarification, attention
+            is shown in form of anchor centered square area in the first
+            stage, and shown as marked point in the second stage.
+            [Right] Anchor-to-joint weight and offset visualization of
+            the two stages in A2J-Transformer+ on InterHand2.6M, HO-3D V2, NYU and ITOP datasets.
+          </p>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="BibTeX">
+  <div class="container is-max-desktop content">
+    <h2 class="title">BibTeX</h2>
+    <pre><code>@article{jiang20253d,
+  title={3D Hand Pose Estimation via Articulated Anchor-to-Joint 3D Local Regressors},
+  author={Jiang, Changlong and Xiao, Yang and Zheng, Jinghong and Kuang, Haohong and Wu, Cunlin and Zhang, Mingyang and Cao, Zhiguo and Du, Min and Zhou, Joey Tianyi and Yuan, Junsong},
+  journal={IEEE Transactions on Pattern Analysis and Machine Intelligence},
+  year={2025},
+  publisher={IEEE},
+  doi={10.1109/TPAMI.2025.3609907}
+}</code></pre>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <a class="icon-link"
+         href="https://ieeexplore.ieee.org/document/11165058">
+        <i class="fas fa-file-pdf"></i>
+      </a>
+      <a class="icon-link" href="https://github.com/ChanglongJiangGit" class="external-link" disabled>
+        <i class="fab fa-github"></i>
+      </a>
+    </div>
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p>
+            This website is licensed under a <a rel="license"
+                                                href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+          <p>
+            Thanks to <a
+              href="https://github.com/nerfies/nerfies.github.io">Nerfies</a>
+              for the website template.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
